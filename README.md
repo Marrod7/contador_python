@@ -7,3 +7,4 @@ git remote add origin https://github.com/Marrod7/contador_python.git
 git push -u origin main
 
 
+pedra_papel_tesoura
